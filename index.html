@@ -1,0 +1,252 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8" />-->
+<!--    <title>Products</title>-->
+<!--    <link rel="stylesheet" href="styles.css" />-->
+<!--</head>-->
+<!--<body>-->
+
+<!--<header class="navbar">-->
+<!--    <div class="logo">⌘</div>-->
+<!--    <nav>-->
+<!--        <a class="active">Products</a>-->
+<!--        <a>Solutions</a>-->
+<!--        <a>Community</a>-->
+<!--        <a>Resources</a>-->
+<!--        <a>Pricing</a>-->
+<!--        <a>Contact</a>-->
+<!--        <a>Link</a>-->
+<!--    </nav>-->
+<!--    <div class="auth">-->
+<!--        <button class="btn ghost">Sign in</button>-->
+<!--        <button class="btn">Register</button>-->
+<!--    </div>-->
+<!--</header>-->
+
+<!--<main class="container">-->
+
+<!--    &lt;!&ndash; Sidebar &ndash;&gt;-->
+<!--    <aside class="filters">-->
+<!--        <h4>Keywords</h4>-->
+<!--        <div class="tags">-->
+<!--            <span>Spring ×</span>-->
+<!--            <span>Smart ×</span>-->
+<!--            <span>Modern ×</span>-->
+<!--        </div>-->
+
+<!--        <div class="section">-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--            <p>Description</p>-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--            <p>Description</p>-->
+<!--        </div>-->
+
+<!--        <div class="section">-->
+<!--            <h4>Price</h4>-->
+<!--            <input type="range" />-->
+<!--            <div class="price">$0 - $100</div>-->
+<!--        </div>-->
+
+<!--        <div class="section">-->
+<!--            <h4>Color</h4>-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--        </div>-->
+
+<!--        <div class="section">-->
+<!--            <h4>Size</h4>-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--            <label><input type="checkbox"> Label</label>-->
+<!--        </div>-->
+<!--    </aside>-->
+
+<!--    &lt;!&ndash; Content &ndash;&gt;-->
+<!--    <section class="content">-->
+<!--        <div class="toolbar">-->
+<!--            <input class="search" placeholder="Search" />-->
+<!--            <div class="sort">-->
+<!--                <button class="active">✔ New</button>-->
+<!--                <button>Price ascending</button>-->
+<!--                <button>Price descending</button>-->
+<!--                <button>Rating</button>-->
+<!--            </div>-->
+<!--        </div>-->
+
+<!--        <div class="grid">-->
+<!--            &lt;!&ndash; Card &ndash;&gt;-->
+<!--            <div class="card">-->
+<!--                <div class="img"></div>-->
+<!--                <p>Text</p>-->
+<!--                <strong>$0</strong>-->
+<!--            </div>-->
+
+<!--            <div class="card"><div class="img"></div><p>Text</p><strong>$0</strong></div>-->
+<!--            <div class="card"><div class="img"></div><p>Text</p><strong>$0</strong></div>-->
+<!--            <div class="card"><div class="img"></div><p>Text</p><strong>$0</strong></div>-->
+<!--            <div class="card"><div class="img"></div><p>Text</p><strong>$0</strong></div>-->
+<!--            <div class="card"><div class="img"></div><p>Text</p><strong>$0</strong></div>-->
+<!--        </div>-->
+<!--    </section>-->
+
+<!--</main>-->
+
+<!--<footer class="footer">-->
+<!--    <div class="footer-col">-->
+<!--        <h4>Use cases</h4>-->
+<!--        <p>UI design</p>-->
+<!--        <p>UX design</p>-->
+<!--        <p>Wireframing</p>-->
+<!--        <p>Diagramming</p>-->
+<!--        <p>UX design</p>-->
+<!--        <p>Wireframing</p>-->
+<!--        <p>Diagramming</p>-->
+<!--    </div>-->
+
+<!--    <div class="footer-col">-->
+<!--        <h4>Explore</h4>-->
+<!--        <p>Design</p>-->
+<!--        <p>Prototyping</p>-->
+<!--        <p>Design systems</p>-->
+<!--        <p>FigJam</p>-->
+<!--        <p>UX design</p>-->
+<!--        <p>Wireframing</p>-->
+<!--        <p>Diagramming</p>-->
+<!--    </div>-->
+
+<!--    <div class="footer-col">-->
+<!--        <h4>Resources</h4>-->
+<!--        <p>Blog</p>-->
+<!--        <p>Colors</p>-->
+<!--        <p>Support</p>-->
+<!--        <p>Developers</p>-->
+<!--        <p>UX design</p>-->
+<!--        <p>Wireframing</p>-->
+<!--        <p>Diagramming</p>-->
+<!--    </div>-->
+<!--</footer>-->
+
+<!--</body>-->
+<!--</html>-->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Products</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+    <div class="logo">⌘</div>
+    <nav>
+        <a class="active">Products</a>
+        <a>Solutions</a>
+        <a>Community</a>
+        <a>Resources</a>
+        <a>Pricing</a>
+        <a>Contact</a>
+        <a>Link</a>
+    </nav>
+    <div class="auth">
+        <button class="btn ghost">Sign in</button>
+        <button class="btn">Register</button>
+    </div>
+    <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- Sidebar --><!-- Sidebar -->
+    <aside class="filters">
+        <h4>Keywords</h4>
+        <div class="tags">
+            <span>Spring ×</span>
+            <span>Smart ×</span>
+            <span>Modern ×</span>
+        </div>
+
+        <!-- Price range (სადაც შეგიძლიათ დაამატოთ JS ფილტრაცია) -->
+        <div class="section">
+            <h4>Price</h4>
+            <input type="range" id="price-range" min="0" max="100" value="100" />
+            <div class="price" id="price-label">$0 - $100</div>
+        </div>
+
+
+        <!-- Color filter -->
+        <div class="section">
+            <h4>Color</h4>
+            <label><input type="checkbox" value="blue" class="filter-color"> Blue</label>
+            <label><input type="checkbox" value="red" class="filter-color"> Red</label>
+            <label><input type="checkbox" value="green" class="filter-color"> Green</label>
+        </div>
+
+        <!-- Size filter -->
+        <div class="section">
+            <h4>Size</h4>
+            <label><input type="checkbox" value="S" class="filter-size"> S</label>
+            <label><input type="checkbox" value="M" class="filter-size"> M</label>
+            <label><input type="checkbox" value="L" class="filter-size"> L</label>
+        </div>
+    </aside>
+
+
+    <!-- Content -->
+    <section class="content">
+        <div class="toolbar">
+            <input class="search" placeholder="Search" />
+            <div class="sort">
+                <button class="active" data-sort="new">✔ New</button>
+                <button data-sort="asc">Price ascending</button>
+                <button data-sort="desc">Price descending</button>
+                <button data-sort="rating">Rating</button>
+            </div>
+
+        </div>
+
+        <div class="grid" id="product-grid">
+            <!-- JS will populate products here -->
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-col">
+        <h4>Use cases</h4>
+        <p>UI design</p>
+        <p>UX design</p>
+        <p>Wireframing</p>
+        <p>Diagramming</p>
+    </div>
+
+    <div class="footer-col">
+        <h4>Explore</h4>
+        <p>Design</p>
+        <p>Prototyping</p>
+        <p>Design systems</p>
+        <p>FigJam</p>
+    </div>
+
+    <div class="footer-col">
+        <h4>Resources</h4>
+        <p>Blog</p>
+        <p>Colors</p>
+        <p>Support</p>
+        <p>Developers</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

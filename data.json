@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Spring Smart Bottle",
+      "price": "$25",
+      "color": "blue",
+      "size": "M",
+      "image": "images/product1.jpeg"
+    },
+    {
+      "id": 2,
+      "title": "Modern Thermos",
+      "price": "$35",
+      "color": "red",
+      "size": "L",
+      "image": "images/product2.jpeg"
+    },
+    {
+      "id": 3,
+      "title": "Smart Coffee Mug",
+      "price": "$15",
+      "color": "green",
+      "size": "S",
+      "image": "images/product3.jpeg"
+    },
+    {
+      "id": 4,
+      "title": "Travel Flask",
+      "price": "$28",
+      "color": "blue",
+      "size": "L",
+      "image": "images/product4.jpeg"
+    },
+    {
+      "id": 5,
+      "title": "Office Mug",
+      "price": "$22",
+      "color": "red",
+      "size": "M",
+      "image": "images/product5.jpeg"
+    },
+    {
+      "id": 6,
+      "title": "Office Mug",
+      "price": "$22",
+      "color": "red",
+      "size": "M",
+      "image": "images/product6.jpeg"
+    }
+  ]
+}
